@@ -69,6 +69,32 @@ GujiStudio 把「古籍排版」拆成两块，让你只管内容、引擎管版
 
 ---
 
+## 局限性说明
+
+鉴于 GujiStudio 当前已发现的问题，结合能力现状，特提醒各位，谨慎选择 GujiStudio。
+
+### 无字体管理能力
+
+GujiStudio 只专注于古籍排版，不涉及字体查找、安装、授权等管理工作。有这个需求的请参考提示自寻字体，或另寻软件支持，推荐：[100font 免费商用字体大全](https://www.100font.com/)。
+
+![GujiStudio 内的「字体推荐」提示与免费商用字体示例](screenshot/ss06.png)
+
+使用 GujiStudio 需要在本地电脑上安装好想用的字体，然后在【版式参数】中设置正文、夹注、释文、批注、版心等字体。
+
+![版式参数中的字体选择：正文、夹注、释文、标题、徽标、注音、标点、批注等](screenshot/ss07.png)
+
+### 应用依赖需要自己处理
+
+GujiStudio 依赖操作系统的 WebView2 组件，如果没有安装，可能导致无法运行。
+
+Win7、Win10 下双击 `GujiStudio.exe` 静默闪退、无报错，无法运行的，是缺少 Microsoft Edge WebView2 Runtime 依赖。请在 Windows 官方主页下载安装：<https://developer.microsoft.com/en-us/microsoft-edge/webview2/>
+
+### 应用升级兼容无法完全保证
+
+GujiStudio 升级到更高版本，无法完全保证对低版本图书项目的兼容，虽不会对文本做破坏，但版式样式可能需要微调参数。
+
+---
+
 ## 下载安装
 
 GujiStudio 是**桌面应用**，现已发布**正式版 v1.0.2**，请从本仓库的发布页获取安装包：
