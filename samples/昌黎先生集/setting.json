@@ -20,7 +20,9 @@
     }
   ],
   "packs": {
-    "cover": {},
+    "cover": {
+      "bind": "siyan"
+    },
     "fly": {},
     "colophon": {}
   }

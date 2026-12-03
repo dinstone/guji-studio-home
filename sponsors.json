@@ -15,14 +15,15 @@
     { "title": "解锁：更多古籍底本模板", "goal": 1000, "current": 320 }
   ],
   "sponsors": [
-    { "name": "张总", "amount": 500, "tier": "战投者", "date": "2026-10-10", "message": "支持古籍数字化！", "link": "" },
-    { "name": "liuliu", "amount": 200, "tier": "赞助者", "date": "2026-10-18", "message": "加油！", "link": "" },
-    { "name": "大象无形2645", "amount": 66, "tier": "赞助者", "date": "2026-10-31", "message": "支持一下！", "link": "" },
-    { "name": "匿名(100***2413)", "amount": 10, "tier": "赞助者", "date": "2026-10-25", "message": "很好用！继续！", "link": "" },
-    { "name": "张瑞雪", "amount": 10, "tier": "赞助者", "date": "2026-10-29", "message": "软件太好了，希望继续改进。比如夹注中间间距太宽，能否改成可调？", "link": "" },
-    { "name": "深邃静默", "amount": 5, "tier": "赞助者", "date": "2026-11-20", "message": "", "link": "" },
-    { "name": "Young", "amount": 5, "tier": "赞助者", "date": "2026-11-24", "message": "", "link": "" },
-    { "name": "医行圆", "amount": 3, "tier": "赞助者", "date": "2026-11-24", "message": "感谢你的软件!一个小问题:字体，对自造的字会错位，原因未知。", "thanks": "谢谢反馈！自造字错位的问题已在新版修复，欢迎再试。", "link": "" },
-    { "name": "探古观今", "amount": 1, "tier": "赞助者", "date": "2026-11-09", "message": "", "link": "" }
+    { "name": "张总", "amount": 500, "tier": "战投者", "date": "2026-10-10", "message": "支持古籍数字化！"},
+    { "name": "liuliu", "amount": 200, "tier": "赞助者", "date": "2026-10-18", "message": "加油！"},
+    { "name": "匿名(100***2413)", "amount": 10, "tier": "赞助者", "date": "2026-10-25", "message": "很好用！继续！", "thanks": "感谢认可！🙏🏻"},
+    { "name": "张瑞雪", "amount": 10, "tier": "赞助者", "date": "2026-10-29", "message": "软件太好了，希望继续改进。比如夹注中间间距太宽，能否改成可调？", "thanks": "谢谢反馈！夹注可调间隙已在新版修复，欢迎再试。"},
+    { "name": "大象无形2645", "amount": 66, "tier": "赞助者", "date": "2026-10-31", "message": "支持一下！", "thanks": "感谢赞助！🙏🏻"},
+    { "name": "探古观今", "amount": 1, "tier": "赞助者", "date": "2026-11-09", "message": "", "thanks": "感谢赞助！🙏🏻"},
+    { "name": "深邃静默", "amount": 5, "tier": "赞助者", "date": "2026-11-20", "message": "", "thanks": "感谢赞助！🙏🏻"},
+    { "name": "Young", "amount": 5, "tier": "赞助者", "date": "2026-11-24", "message": "", "thanks": "感谢赞助！🙏🏻"},
+    { "name": "医行圆", "amount": 3, "tier": "赞助者", "date": "2026-11-24", "message": "感谢你的软件!一个小问题:字体，对自造的字会错位，原因未知。", "thanks": "谢谢反馈！自造字错位的问题已在新版修复，欢迎再试。"},
+    { "name": "邵二狗子", "amount": 100, "tier": "赞助者", "date": "2026-12-03", "message": "", "thanks": "感谢赞助！🙏🏻"}
   ]
 }
