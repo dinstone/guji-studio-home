@@ -61,7 +61,7 @@
     "fish_decor": "clover",
     "fish_line_color": "#b51a00",
     "fish_line_margin": 5,
-    "fish_line_width": 0,
+    "fish_line_width": 5,
     "fish_mid_color": "#1a1a1a",
     "fish_mid_direction": "1",
     "fish_mid_pos": 0.54,

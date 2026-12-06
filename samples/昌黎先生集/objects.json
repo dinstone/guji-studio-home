@@ -1,4 +1,107 @@
 {
   "version": 1,
-  "items": []
+  "items": [
+    {
+      "anchorMode": "page",
+      "asset": "cy01.png",
+      "id": "ly_mxa4m2a15g5t",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "h": 151.7534197538537,
+        "leaf": 0,
+        "near": null,
+        "w": 86.06959508573145,
+        "x": 3172.5016441714292,
+        "y": 1349.2632865626451
+      },
+      "type": "layer",
+      "unit": "chap_pmwqddc30yc0nw"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "cy02.png",
+      "id": "ly_mxa4naktcrxy",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "h": 172.66484091674982,
+        "leaf": 0,
+        "near": null,
+        "w": 159.61671165714094,
+        "x": 3010.5183558285703,
+        "y": 1257.8224204583748
+      },
+      "type": "layer",
+      "unit": "chap_pmwqddc30yc0nw"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "cy03.png",
+      "id": "ly_mxa4odehent4",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "h": 168.66666666666666,
+        "leaf": 0,
+        "near": 185,
+        "w": 158.3821138211382,
+        "x": 3012.361056910569,
+        "y": 1450.039235161937
+      },
+      "type": "layer",
+      "unit": "chap_pmwqddc30yc0nw"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "cy04.png",
+      "id": "ly_mxa4pbge8z20",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "h": 169.54698159998665,
+        "leaf": 0,
+        "near": null,
+        "w": 161.47123429722222,
+        "x": 3083.6954821771883,
+        "y": 1647.2267791428524
+      },
+      "type": "layer",
+      "unit": "chap_pmwqddc30yc0nw"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "cy05.png",
+      "id": "ly_mxa4qqra1a6h",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "h": 420.4047925072814,
+        "leaf": 0,
+        "near": null,
+        "w": 204.51394799732185,
+        "x": 3084.621623331101,
+        "y": 2025.7978244072235
+      },
+      "type": "layer",
+      "unit": "chap_pmwqddc30yc0nw"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "cy06.png",
+      "id": "ly_mxa50batrmvq",
+      "kind": "img",
+      "layerMode": "over",
+      "place": {
+        "h": 478.03065448361457,
+        "leaf": 0,
+        "near": null,
+        "w": 76.94223788275687,
+        "x": 3313.9861266107714,
+        "y": 2017.7474096803244
+      },
+      "type": "layer",
+      "unit": "chap_pmwqddc30yc0nw"
+    }
+  ]
 }
