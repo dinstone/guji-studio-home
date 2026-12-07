@@ -1,0 +1,35 @@
+[
+  {
+    "title": "新册 1",
+    "front": [
+      {
+        "pack": "封面"
+      },
+      {
+        "pack": "扉页"
+      }
+    ],
+    "chapters": [
+      {
+        "volume": "pmx4pay0rlae03"
+      },
+      {
+        "volume": "pmx4pfoj993tix"
+      },
+      {
+        "volume": "pmx4pn7ftiud7a"
+      },
+      {
+        "volume": "pmx4ptfuolnwbg"
+      },
+      {
+        "volume": "pmx4opritpgj8h"
+      }
+    ],
+    "back": [
+      {
+        "pack": "尾页"
+      }
+    ]
+  }
+]

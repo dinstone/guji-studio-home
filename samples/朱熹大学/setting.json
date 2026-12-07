@@ -1,0 +1,27 @@
+{
+  "chapters": [
+    {
+      "id": "pmxb88rntnk52q",
+      "title": "全内容"
+    }
+  ],
+  "volumes": [
+    {
+      "id": "pmxb88pvyhfton",
+      "title": "",
+      "chapters": [
+        "pmxb88rntnk52q"
+      ]
+    }
+  ],
+  "guide": [
+    {
+      "name": "序"
+    }
+  ],
+  "packs": {
+    "cover": {},
+    "fly": {},
+    "colophon": {}
+  }
+}
