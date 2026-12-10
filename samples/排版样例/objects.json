@@ -1,0 +1,282 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "anchor": {
+        "ctx": {
+          "after": "文字绕图四周排。",
+          "before": "。\n\n{S四周S"
+        },
+        "from": 850,
+        "text": "}是",
+        "to": 852
+      },
+      "dir": "v",
+      "id": "o_mxcxkj5rcz4z",
+      "kind": "note",
+      "margin": 0,
+      "offset": 0,
+      "place": {
+        "cy": 220.42,
+        "h": 234.53
+      },
+      "region": "top",
+      "style": {},
+      "type": "note",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchor": {
+        "ctx": {
+          "after": "图四周排。\n⟦T",
+          "before": "{S四周S}是文"
+        },
+        "from": 853,
+        "text": "字绕",
+        "to": 855
+      },
+      "dir": "v",
+      "id": "o_mxcxps8i8c8w",
+      "kind": "note",
+      "margin": 0,
+      "offset": 0,
+      "place": {
+        "cy": 2333.27,
+        "h": 239.46
+      },
+      "region": "bottom",
+      "style": {},
+      "type": "note",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchor": {
+        "ctx": {
+          "after": "2⟧这个也是内容",
+          "before": "字绕图四周排。\n"
+        },
+        "from": 861,
+        "text": "⟦T",
+        "to": 863
+      },
+      "dir": "v",
+      "id": "o_mxcxs5q7fek1",
+      "kind": "note",
+      "offset": 0,
+      "region": "outer",
+      "style": {},
+      "type": "note",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchorMode": "page",
+      "chapter": "",
+      "dir": "v",
+      "id": "o_mxcxuseufdzl",
+      "kind": "note",
+      "place": {
+        "cx": 618.05,
+        "cy": 224.42,
+        "h": 230.37,
+        "leaf": 1
+      },
+      "region": "top",
+      "style": {},
+      "type": "note",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchorMode": "page",
+      "chapter": "",
+      "dir": "v",
+      "id": "o_mxcxw5kdzhuq",
+      "kind": "note",
+      "place": {
+        "cx": 628.84,
+        "cy": 2337.96,
+        "h": 241.16,
+        "leaf": 1
+      },
+      "region": "bottom",
+      "style": {},
+      "type": "note",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "646.png",
+      "chapter": "pmwvilkq4zp0qb",
+      "id": "ly_mxcyzowvtwse",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "h": 227.34741428224913,
+        "leaf": 2,
+        "near": null,
+        "w": 227.34741428224913,
+        "x": 2719.901235713708,
+        "y": 715.4995514306505
+      },
+      "type": "layer",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "642.png",
+      "chapter": "pmwvilkq4zp0qb",
+      "id": "ly_mxcz47lnhsnc",
+      "kind": "img",
+      "layerMode": "over",
+      "place": {
+        "h": 144.98664292574296,
+        "leaf": 2,
+        "near": 0,
+        "w": 170.0587642862918,
+        "x": 2720.036123571371,
+        "y": 1520.7773671790053
+      },
+      "type": "layer",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "645.png",
+      "chapter": "pmwvilkq4zp0qb",
+      "id": "ly_mxcz9vjx72c0",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "h": 302.84392700386735,
+        "leaf": 2,
+        "near": 0,
+        "w": 302.9049385588385,
+        "x": 2484.246523587541,
+        "y": 1188.7220863842567
+      },
+      "type": "layer",
+      "unit": "chap_pmwvilkq4zp0qb",
+      "wrap": "square"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "chema-3.png",
+      "chapter": "pmwvilkq4zp0qb",
+      "id": "ly_mxd1ovahfypn",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "h": 467,
+        "leaf": 2,
+        "near": null,
+        "w": 758,
+        "x": 923.8095852302223,
+        "y": 1018.6012083240128
+      },
+      "type": "layer",
+      "unit": "chap_pmwvilkq4zp0qb",
+      "wrap": "topBottom"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "tanghao-dujingjiehuo-square.png",
+      "chapter": "pmwvilkq4zp0qb",
+      "id": "ly_mxdavb0xdrlu",
+      "kind": "img",
+      "layerMode": "over",
+      "place": {
+        "h": 108.2493520471897,
+        "leaf": 2,
+        "near": 841,
+        "w": 108.2493520471897,
+        "x": 2653.3492036806847,
+        "y": 1859.19010783175
+      },
+      "type": "layer",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "撰写道德经公众号文章.png",
+      "chapter": "pmwvilkq4zp0qb",
+      "id": "ly_mxdaym15zmtl",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "crop": {
+          "h": 0.71,
+          "w": 1,
+          "x": 0,
+          "y": 0.05
+        },
+        "h": 2526,
+        "leaf": 3,
+        "near": null,
+        "w": 1421,
+        "x": 2542.0096997560468,
+        "y": 1509.8574063431768
+      },
+      "type": "layer",
+      "unit": "chap_pmwvilkq4zp0qb",
+      "wrap": "topBottom"
+    },
+    {
+      "anchor": {
+        "ctx": {
+          "after": "为篆书的“水”字",
+          "before": "用图字来显示，如"
+        },
+        "from": 322,
+        "text": "￼",
+        "to": 323
+      },
+      "asset": "font-001.png",
+      "chapter": "pmwvilkq4zp0qb",
+      "id": "pmxfxcy87n06gj",
+      "kind": "img",
+      "type": "figure",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchor": {
+        "ctx": {
+          "after": "】\n@\n\n{圈点",
+          "before": " 黑底白字如下："
+        },
+        "from": 341,
+        "text": "￼",
+        "to": 342
+      },
+      "asset": "font-002.png",
+      "chapter": "pmwvilkq4zp0qb",
+      "id": "pmxfxdm675murv",
+      "kind": "img",
+      "type": "figure",
+      "unit": "chap_pmwvilkq4zp0qb"
+    },
+    {
+      "anchorMode": "page",
+      "asset": "qh.jpg",
+      "chapter": "pmwvilkq4zp0qb",
+      "id": "ly_mxgx8hrxxi7b",
+      "kind": "img",
+      "layerMode": "under",
+      "place": {
+        "crop": {
+          "h": 0.966852,
+          "w": 1,
+          "x": 0,
+          "y": 0
+        },
+        "h": 1867.5266666666664,
+        "leaf": 3,
+        "near": null,
+        "w": 933.7633333333332,
+        "x": 1085.7135714285716,
+        "y": 1295.7590476190474
+      },
+      "type": "layer",
+      "unit": "chap_pmwvilkq4zp0qb",
+      "wrap": "square"
+    }
+  ]
+}

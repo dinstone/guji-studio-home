@@ -1,0 +1,136 @@
+{
+  "chapters": [
+    {
+      "id": "pmwvilkq4zp0qb",
+      "title": "新章节"
+    },
+    {
+      "id": "pmxd3g2kgx1129",
+      "title": "新章节"
+    }
+  ],
+  "volumes": [
+    {
+      "id": "pmwvilj07qcbfm",
+      "title": "",
+      "chapters": [
+        "pmwvilkq4zp0qb"
+      ]
+    },
+    {
+      "id": "pmxd3ftlyswh51",
+      "title": "水印",
+      "template": {
+        "centerStack": {
+          "seams": [],
+          "stack": [
+            {
+              "id": "w1",
+              "pos": 0.1,
+              "type": "divider"
+            },
+            {
+              "dir": "down",
+              "id": "w2",
+              "pos": 0.111,
+              "type": "fish"
+            },
+            {
+              "id": "w3",
+              "pos": 0.186,
+              "type": "title"
+            },
+            {
+              "id": "w4",
+              "pos": 0.526,
+              "type": "vol"
+            },
+            {
+              "id": "w5",
+              "pos": 0.685,
+              "text": "",
+              "type": "pager"
+            },
+            {
+              "dir": "up",
+              "id": "w6",
+              "pos": 0.82,
+              "type": "fish"
+            },
+            {
+              "id": "w7",
+              "pos": 0.83,
+              "type": "divider"
+            },
+            {
+              "id": "wmwvtys7qcq8",
+              "pos": 0.841,
+              "type": "hall"
+            }
+          ],
+          "widgetTypes": {
+            "divider": {
+              "color": "",
+              "width": 18
+            },
+            "fish": {
+              "color": "",
+              "shape": "flower"
+            },
+            "hall": {
+              "align": "center",
+              "color": "",
+              "fam": "",
+              "fontSize": 54,
+              "text": "读经解惑藏"
+            },
+            "image": {},
+            "pager": {
+              "align": "double",
+              "color": "",
+              "fam": "song_tc",
+              "fontSize": 50,
+              "style": "cn"
+            },
+            "seam": {
+              "color": "",
+              "width": 6
+            },
+            "text": {},
+            "title": {
+              "align": "center",
+              "color": "",
+              "fam": "song_tc",
+              "fontSize": 96,
+              "spacing": 1.3,
+              "text": "测试图书"
+            },
+            "vol": {
+              "align": "center",
+              "color": "",
+              "fam": "",
+              "fontSize": 0,
+              "mode": "center",
+              "postfix": "卷X",
+              "spacing": 0,
+              "text": "卷X",
+              "volnames": ""
+            }
+          }
+        },
+        "frame_form": "half",
+        "if_vline": 0,
+        "watermark_src": "qiequxizhouding.png",
+        "watermark_w": 0.8
+      },
+      "chapters": [
+        "pmxd3g2kgx1129"
+      ]
+    }
+  ],
+  "packs": {
+    "cover": {},
+    "fly": {},
+    "colophon": {}
+  }
+}
